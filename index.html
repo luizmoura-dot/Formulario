@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulsifer · Modelos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="logo">Pulsifer<span>.</span></div>
+    <div class="grupo">Logic Gate</div>
+  </header>
+
+  <!-- TÍTULO -->
+  <div class="secao-titulo">
+    <h2>Escolha o seu modelo</h2>
+    <p>Tecnologia de monitoramento feita para cada fase da vida</p>
+  </div>
+
+  <!-- BOTÕES FIXOS NO HTML -->
+  <div class="botoes">
+    <button id="btn-one"  onclick="trocarModelo('one')"  class="ativo" style="background:#555555;">Pulsifer One</button>
+    <button id="btn-plus" onclick="trocarModelo('plus')">Pulsifer Plus</button>
+    <button id="btn-kids" onclick="trocarModelo('kids')">Pulsifer Kids</button>
+  </div>
+
+  <!-- ÁREA DO MODELO -->
+  <div class="modelo-area">
+
+    <!-- Visual SVG da pulseira -->
+    <div class="modelo-visual" id="modeloVisual">
+      <!-- SVG trocado via JS -->
+    </div>
+
+    <!-- Informações -->
+    <div class="modelo-info">
+      <div class="modelo-tag"     id="modeloTag">Para Idosos</div>
+      <div class="modelo-nome"    id="modeloNome">Pulsifer One</div>
+      <div class="separador"></div>
+      <p class="modelo-descricao" id="modeloDescricao">
+        Segurança e tranquilidade para quem você ama. Monitoramento contínuo com alertas instantâneos para familiares.
+      </p>
+
+      <div class="funcionalidades">
+        <div class="func-item">
+          <span class="func-icone" id="icone1">🆘</span>
+          <div class="func-texto">
+            <strong id="titulo1">Botão SOS</strong>
+            <span   id="desc1">Acionamento de emergência com um toque</span>
+          </div>
+        </div>
+        <div class="func-item">
+          <span class="func-icone" id="icone2">❤️</span>
+          <div class="func-texto">
+            <strong id="titulo2">Monitor Cardíaco</strong>
+            <span   id="desc2">Frequência cardíaca medida em tempo real</span>
+          </div>
+        </div>
+        <div class="func-item">
+          <span class="func-icone" id="icone3">🌡️</span>
+          <div class="func-texto">
+            <strong id="titulo3">Temperatura Corporal</strong>
+            <span   id="desc3">Detecta febre e variações térmicas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /modelo-area -->
+  <div id="footer">
+  <p>© 2026 Todos os direitos reservados</p>
+  <a href="Contato.html" target="_blank">Contato</a>
+  <a href="QuemSomos.html" target="_blank">Quem somos</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #111111;
+  min-height: 100vh;
+}
+
+/* =============================================
+   CABEÇALHO — azul
+============================================= */
+header {
+  padding: 32px 60px;
+  background: #4a90d9;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.logo {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+
+
+/* Seção */
+.form-section {
+  max-width: 600px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+/* Card */
+.form-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+/* Campos */
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.campo label {
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.campo input,
+.campo textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #4a90d9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #357abd;
+}
+
+
+textarea {
+  resize: none;
+}

@@ -1,0 +1,97 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #111111;
+  min-height: 100vh;
+}
+
+/* =============================================
+   CABEÇALHO — azul
+============================================= */
+header {
+  padding: 32px 60px;
+  background: #4a90d9;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.logo {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+
+
+
+body {
+  background-color: #f7f7f7;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Seção */
+.equipe-section {
+  max-width: 900px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+/* Subtítulo */
+.subtitulo {
+  color: #888;
+  margin-bottom: 40px;
+}
+
+/* Lista */
+.lista-equipe {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Card */
+.card-equipe {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #eee;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.card-equipe:hover {
+  transform: translateY(-4px);
+  border-color: #ddd;
+}
+
+/* Topo com imagem */
+.topo-equipe {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+/* Avatar */
+.topo-equipe img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #eee;
+}
+
+/* Nome */
+.topo-equipe h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* Texto */
+.card-equipe p {
+  margin: 6px 0;
+  color: #666;
+}
