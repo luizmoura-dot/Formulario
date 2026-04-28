@@ -83,3 +83,12 @@ button:hover {
 textarea {
   resize: none;
 }
+
+.linha-dupla {
+  display: flex;
+  gap: 15px; /* espaço entre os campos */
+}
+
+.linha-dupla .campo {
+  flex: 1; /* faz os dois ocuparem o mesmo espaço */
+}
